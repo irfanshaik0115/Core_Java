@@ -1,0 +1,15 @@
+package helloworldpackage;
+
+public class StringFormatting {
+
+	public static void main(String[] args) {
+		String info = "";
+		info+= "I am Bob the Builder";
+		info+= " ";
+		info+= "Here to Help";
+		
+		System.out.println(info);
+
+	}
+
+}
